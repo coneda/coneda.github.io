@@ -17,7 +17,7 @@
           {%- assign aktiv = false -%}
           {%- if page.url == eintrag.url -%}{%- assign aktiv = true -%}{%- endif -%}
           {%- if eintrag.url == "/neuigkeiten/" and page.layout == "post" -%}{%- assign aktiv = true -%}{%- endif -%}
-          <li><a href="{{ ziel }}"{% if aktiv %} aria-current="page"{% endif %}{% if eintrag.sprache %} lang="{{ eintrag.sprache }}" hreflang="{{ eintrag.sprache }}"{% endif %}{% if eintrag.extern %} class="extern"{% endif %}>{{ eintrag.titel }}</a></li>
+          <li><a href="{{ ziel }}"{% if aktiv %} aria-current="page"{% endif %}{% if eintrag.sprache %} lang="{{ eintrag.sprache }}" hreflang="{{ eintrag.sprache }}"{% endif %}{% if eintrag.extern %} class="extern" target="_blank" rel="noopener"{% endif %}>{{ eintrag.titel }}{% if eintrag.extern %}<span class="unsichtbar"> {% if sprache == "en" %}(opens in a new tab){% else %}(öffnet in neuem Tab){% endif %}</span>{% endif %}</a></li>
         {%- endfor -%}
       </ul>
     </nav>

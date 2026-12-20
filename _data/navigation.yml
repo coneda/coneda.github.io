@@ -1,4 +1,4 @@
-# Hauptnavigation. "extern: true" öffnet keine neue Seite, kennzeichnet aber Links nach außen.
+# Hauptnavigation. "extern: true" öffnet den Link in einem neuen Tab und kennzeichnet ihn mit einem Pfeil.
 de:
   - titel: Über ConedaKOR
     url: /
