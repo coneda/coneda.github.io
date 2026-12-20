@@ -34,7 +34,7 @@ ConedaKOR is free software under the AGPL-3.0. Source code, documentation and al
 
 University departments, research institutions and archives, among them the Institute of Art History at Goethe University Frankfurt, whose [installation](https://kor.uni-frankfurt.de/) holds around 350,000 entities for around 1,000 users.
 
-[All references (German)]({{ '/referenzen/' | relative_url }})
+[All references]({{ '/en/references/' | relative_url }})
 
 </section>
 

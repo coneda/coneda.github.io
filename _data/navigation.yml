@@ -19,6 +19,8 @@ de:
 en:
   - titel: About ConedaKOR
     url: /en/
+  - titel: References
+    url: /en/references/
   - titel: Documentation
     url: https://github.com/coneda/kor/blob/master/docs/overview.md
     extern: true

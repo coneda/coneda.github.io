@@ -17,3 +17,5 @@ ConedaKOR wird oder wurde unter anderem an diesen Einrichtungen eingesetzt:
 - Oswin-Köhler-Archiv, Frankfurt am Main
 - Ruhr-Universität Bochum
 - Textdatenbank und Wörterbuch des Klassischen Maya, Bonn
+
+English version: [References]({{ '/en/references/' | relative_url }}){: lang="en" hreflang="en"}
