@@ -14,4 +14,4 @@ Das Institut für Kunstgeschichte der Universität des Saarlandes ermöglicht ei
 Seit März 2009 legt das Institut einen neuen Bildbestand an. Coneda hat dafür mit ConedaKOR die erste Bilddatenbank vor Ort eingerichtet – individuell nach den Ideen und Bedürfnissen des Instituts. *  
 *
 
-URL: <http://bdb.kunstgeschichte.uni-saarland.de/>
+URL: bdb.kunstgeschichte.uni-saarland.de (nicht mehr online, [Archivversion](https://web.archive.org/web/20190729145722/http://bdb.kunstgeschichte.uni-saarland.de/))

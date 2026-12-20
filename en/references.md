@@ -3,6 +3,7 @@ layout: page
 lang: en
 title: References
 permalink: /en/references/
+uebersetzung: /referenzen/
 ---
 
 ConedaKOR is or has been used at the following institutions, among others:

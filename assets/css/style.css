@@ -112,6 +112,8 @@ main { display: block; }
 .start li::marker { color: var(--kor); }
 .start .hinweis { max-width: var(--mass); margin: 3rem 0 0 calc((100% - 3rem) / 3 + 3rem); background: var(--flaeche); padding: 1.2rem 1.4rem; }
 .start .hinweis p { margin: 0; }
+.veraltet { background: var(--flaeche); border-left: 4px solid var(--kor); padding: 1rem 1.2rem; margin: 0 0 2rem; font-family: var(--sans); }
+.veraltet p { margin: 0; }
 
 /* Neuigkeiten: Jahre als Knoten auf einer Linie */
 .archiv { max-width: 56rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }

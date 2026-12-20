@@ -28,6 +28,23 @@ defaults:
       type: posts
     values:
       layout: post
+  # Vorschaubild beim Teilen (Mastodon, LinkedIn, Messenger)
+  - scope:
+      path: ""
+    values:
+      image:
+        path: /assets/img/vorschau.png
+        width: 1200
+        height: 630
+        alt: "ConedaKOR – Die graphbasierte Datenbank für Sammlungen"
+  - scope:
+      path: "en"
+    values:
+      image:
+        path: /assets/img/vorschau-en.png
+        width: 1200
+        height: 630
+        alt: "ConedaKOR – The graph-based database for collections"
 
 exclude:
   - README.md

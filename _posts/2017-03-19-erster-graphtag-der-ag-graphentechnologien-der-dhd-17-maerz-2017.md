@@ -15,4 +15,4 @@ Unter dem Thema „CIDOC-CRM als Informationszwischenschicht“ präsentierte Mo
 
 [![Der Entitätseditor von ConedaKOR]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity-300x196.png)]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity.png)
 
-[Link zur Veranstaltungsseite](http://www.digitale-akademie.de/forschung/graphentechnologien/graphtag/).
+Die damalige Veranstaltungsseite ist nicht mehr online.

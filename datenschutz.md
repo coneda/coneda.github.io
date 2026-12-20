@@ -2,6 +2,7 @@
 layout: page
 title: Datenschutzerklärung
 permalink: /datenschutz/
+uebersetzung: /en/privacy/
 ---
 
 ## 1. Verantwortliche

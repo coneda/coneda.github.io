@@ -11,6 +11,4 @@ description: "Ein Clip zum Vortrag im Rahmen der prometheus-Tagung 2011: „Die 
 
 Ein Clip zum Vortrag im Rahmen der prometheus-Tagung 2011: „Die digitale Perspektive – eine schöne Aussicht? Verbinden – verorten – verwandeln – verankern“, 4./5. November 2011 an der Universität zu Köln.
 
-[Video auf Vimeo ansehen](https://vimeo.com/32856842)
-
-[Fabian Cremer – ConedaKOR](https://vimeo.com/32856842) from [prometheus Bildarchiv](https://vimeo.com/prometheusbildarchiv) on [Vimeo](https://vimeo.com).
+Das Video „Fabian Cremer – ConedaKOR“ wurde vom prometheus-Bildarchiv auf Vimeo veröffentlicht und ist dort nicht mehr verfügbar.

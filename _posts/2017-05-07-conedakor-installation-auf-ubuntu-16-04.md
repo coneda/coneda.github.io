@@ -7,6 +7,7 @@ categories: ["Aktuelles"]
 tags: ["Installation", "Start", "Ubuntu"]
 permalink: /conedakor-installation-auf-ubuntu-16-04/
 description: "Die Installation auf einem Ubuntu 16.04 gelingt besonders leicht, weil die Version des Phusion Passenger Moduls ausreichend aktuell ist. Wie empfehlen diese Installationsvariante …"
+veraltet: "Die Anleitung stammt von 2017; Ubuntu 16.04 und die genannten Programmversionen werden nicht mehr unterstützt."
 ---
 
 Die Installation auf einem Ubuntu 16.04 gelingt besonders leicht, weil die Version des Phusion Passenger Moduls ausreichend aktuell ist. Wie empfehlen diese Installationsvariante nur für erfahrene Systemadminsitratoren. Fertige Installationen lassen sich in Form von VirtualBox VMs herunterladen, siehe dazu: [Installation mit VirtualBox Appliance]({{ site.baseurl }}/conedakor-als-virtualbox-appliance/).
@@ -44,7 +45,7 @@ Installieren Sie nun die Abhängigkeiten mit bundler. Diese werden in einem sepa
 
     bundle install --path=/opt/kor/bundle
 
-Erstellen Sie eine Datenbank-Konfiguration aus der mitgelieferten vorlage. Diese muss im Anschluß an Ihre konkrete Datenbank-Server angepasst werden. Wenn Sie mehr erfahren wollen, werfen Sie am besten einen Blick auf die relevante [Dokumentation von Ruby on Rails](http://guides.rubyonrails.org/v4.2/configuring.html#configuring-a-database):
+Erstellen Sie eine Datenbank-Konfiguration aus der mitgelieferten vorlage. Diese muss im Anschluß an Ihre konkrete Datenbank-Server angepasst werden. Wenn Sie mehr erfahren wollen, werfen Sie am besten einen Blick auf die relevante [Dokumentation von Ruby on Rails](https://guides.rubyonrails.org/v4.2/configuring.html#configuring-a-database):
 
     cp config/database.yml.example config/database.yml
 

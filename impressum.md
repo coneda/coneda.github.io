@@ -2,6 +2,7 @@
 layout: page
 title: Impressum
 permalink: /impressum/
+uebersetzung: /en/imprint/
 ---
 
 **Angaben gemäß § 18 Abs. 1 MStV**  

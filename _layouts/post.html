@@ -5,6 +5,11 @@ layout: default
   <p class="zurueck"><a href="{{ '/neuigkeiten/' | relative_url }}">Alle Neuigkeiten</a></p>
   <h1>{{ page.title }}</h1>
   <p class="meta">{% include datum.html date=page.date %}{% if page.author and page.author != "" %}, {{ page.author }}{% endif %}</p>
+  {%- if page.veraltet %}
+  <aside class="veraltet" role="note">
+    <p><strong>Dieser Beitrag ist veraltet.</strong> {{ page.veraltet }} Aktuelle Informationen und Installationsanleitungen stehen in der <a href="https://github.com/coneda/kor/blob/master/docs/overview.md">Dokumentation</a>.</p>
+  </aside>
+  {%- endif %}
   <div class="text">
 {{ content }}
   </div>

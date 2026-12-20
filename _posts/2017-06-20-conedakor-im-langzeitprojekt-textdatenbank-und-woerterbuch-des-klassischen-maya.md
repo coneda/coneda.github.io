@@ -9,6 +9,6 @@ permalink: /conedakor-im-langzeitprojekt-textdatenbank-und-woerterbuch-des-klass
 description: "„Ein weiteres wichtiges Element zur technischen Umsetzung stellt die Bilddatenbank des Webservice DARIAH-DE dar. Genauer gesagt wird der Dienst ConedaKor, der von DARIAH-DE bereit …"
 ---
 
-„Ein weiteres wichtiges Element zur technischen Umsetzung stellt die Bilddatenbank des Webservice DARIAH-DE dar. Genauer gesagt wird der Dienst ConedaKor, der von DARIAH-DE bereit gestellt wird, genutzt, um Bildsammlungen zum kulturhistorischen Mayabereich zu präsentieren und zu verwalten.“ (aus: Marvin Moosbacher, [Die Entzifferung der Mayahieroglyphen im digitalen Zeitalter](http://dhc.hypotheses.org/371), 12.06.17)
+„Ein weiteres wichtiges Element zur technischen Umsetzung stellt die Bilddatenbank des Webservice DARIAH-DE dar. Genauer gesagt wird der Dienst ConedaKor, der von DARIAH-DE bereit gestellt wird, genutzt, um Bildsammlungen zum kulturhistorischen Mayabereich zu präsentieren und zu verwalten.“ (aus: Marvin Moosbacher, [Die Entzifferung der Mayahieroglyphen im digitalen Zeitalter](https://dhc.hypotheses.org/371), 12.06.17)
 
-Mehr über das Langzeitprojekt „Textdatenbank und Wörterbuch des klassischen Maya“ unter: <http://www.mayawoerterbuch.de>
+Mehr über das Langzeitprojekt „Textdatenbank und Wörterbuch des klassischen Maya“ unter: <https://classicmayan.org/>

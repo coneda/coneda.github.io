@@ -13,7 +13,7 @@ Aufgrund ihres Kenntnisstands sind Studierende in einer frühen Phase des Kunstg
 
 Diese Möglichkeit stellt verständlich keine spezifische Besonderheit dar, macht aber deutlich, dass nur eine hohe Datendichte dieses Vorgehen wirklich sinnvoll macht. Um nun die eingeschränkten personellen Ressourcen im Frankfurter Kunstgeschichtlichen Institut zu unterstützen, haben wir uns eine semi-automatisierte Lösung im Zusammenspiel mit dem Datenbestand aus [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) überlegt.
 
-Da in der Frankfurter [ConedaKOR-Installation](https://kor.uni-frankfurt.de/) die [GND-ID](http://www.dnb.de/DE/Standardisierung/GND/gnd_node.html) für Personen und Orte abgelegt wird und genau diese Identifier auch in Wikidata vorhanden sind, werden die Relationen zwischen den – mit einer GND-ID versehenen – Entitäten in Wikidata mit denen in der Frankfurter KOR-Installation verglichen. Jede dort nicht vorhandene Relation wird eingetragen und mit einem entsprechenden Label („Aussage aus Wikidata übernommen“) versehen.
+Da in der Frankfurter [ConedaKOR-Installation](https://kor.uni-frankfurt.de/) die [GND-ID](https://www.dnb.de/gnd) für Personen und Orte abgelegt wird und genau diese Identifier auch in Wikidata vorhanden sind, werden die Relationen zwischen den – mit einer GND-ID versehenen – Entitäten in Wikidata mit denen in der Frankfurter KOR-Installation verglichen. Jede dort nicht vorhandene Relation wird eingetragen und mit einem entsprechenden Label („Aussage aus Wikidata übernommen“) versehen.
 
 Interesse am Script? Schreiben Sie uns eine Mail!
 

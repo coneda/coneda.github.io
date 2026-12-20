@@ -3,6 +3,7 @@ layout: page
 lang: en
 title: Privacy policy
 permalink: /en/privacy/
+uebersetzung: /datenschutz/
 ---
 
 This is an English translation of the [Datenschutzerklärung]({{ '/datenschutz/' | relative_url }}){: lang="de" hreflang="de"}. Only the German version is legally binding.

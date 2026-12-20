@@ -5,7 +5,7 @@ title: ConedaKOR in English
 permalink: /en/
 ueberschrift: The graph-based database for collections
 lead: ConedaKOR is a web-based database for managing and presenting object collections in the image-based humanities and cultural studies. Images, videos, PDFs, people, places and works are stored as entities in a graph and linked by relationships, so connections can be explored instead of being maintained in lists.
-version_text: "Current version: 5.1.0 (December 2025)"
+uebersetzung: /
 ---
 
 <section markdown="1">
@@ -24,7 +24,7 @@ version_text: "Current version: 5.1.0 (December 2025)"
 
 ## Open source, actively developed
 
-ConedaKOR is free software under the AGPL-3.0. Source code, documentation and all releases are on [GitHub](https://github.com/coneda/kor). Version 5.1.0 was released in December 2025; the [changelog](https://github.com/coneda/kor/blob/master/CHANGELOG.md) lists what has changed.
+ConedaKOR is free software under the AGPL-3.0. Source code, documentation and all releases are on [GitHub](https://github.com/coneda/kor). Version {{ site.data.version.nummer }} was released in {{ site.data.version.datum_en }}; the [release notes]({{ site.data.version.release }}) and the [changelog](https://github.com/coneda/kor/blob/master/CHANGELOG.md) list what has changed.
 
 </section>
 

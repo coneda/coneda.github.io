@@ -3,6 +3,7 @@ layout: page
 lang: en
 title: Legal notice
 permalink: /en/imprint/
+uebersetzung: /impressum/
 ---
 
 This is an English translation of the [Impressum]({{ '/impressum/' | relative_url }}){: lang="de" hreflang="de"}. Only the German version is legally binding.

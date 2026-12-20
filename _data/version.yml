@@ -1,0 +1,8 @@
+# Aktuelle Version von ConedaKOR.
+# Bei einem neuen Release nur diese Datei anpassen und einen Beitrag unter _posts anlegen.
+# Die Startseiten (deutsch und englisch) übernehmen die Angaben automatisch.
+nummer: "5.1.0"
+datum_de: "Dezember 2025"
+datum_en: "December 2025"
+beitrag: /conedakor-5-1-0-ist-erschienen/
+release: https://github.com/coneda/kor/releases/tag/v5.1.0

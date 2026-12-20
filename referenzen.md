@@ -2,6 +2,7 @@
 layout: page
 title: Referenzen
 permalink: /referenzen/
+uebersetzung: /en/references/
 ---
 
 ConedaKOR wird oder wurde unter anderem an diesen Einrichtungen eingesetzt:

@@ -2,9 +2,9 @@
 layout: home
 ueberschrift: Die graphbasierte Datenbank für Sammlungen
 lead: ConedaKOR ist ein webbasiertes Datenbanksystem für die Verwaltung und Präsentation von Objektsammlungen in den bildbasierten Kultur- und Geisteswissenschaften. Abbildungen, Videos, PDFs, Personen, Orte und Werke werden als Entitäten in einem Graphen gespeichert und über Beziehungen verknüpft. So lassen sich Zusammenhänge erkunden, statt sie in Listen nachzupflegen.
-version_text: "Aktuelle Version: 5.1.0 (Dezember 2025)"
 redirect_from:
   - /conedakor-3/
+uebersetzung: /en/
 ---
 
 <section markdown="1">
@@ -23,7 +23,7 @@ redirect_from:
 
 ## Offen und aktiv weiterentwickelt
 
-ConedaKOR ist freie Software unter der AGPL-3.0. Quellcode, Dokumentation und alle Versionen liegen auf [GitHub](https://github.com/coneda/kor). Die aktuelle Version 5.1.0 ist im Dezember 2025 erschienen; was sich geändert hat, steht im [Changelog](https://github.com/coneda/kor/blob/master/CHANGELOG.md).
+ConedaKOR ist freie Software unter der AGPL-3.0. Quellcode, Dokumentation und alle Versionen liegen auf [GitHub](https://github.com/coneda/kor). Die aktuelle Version {{ site.data.version.nummer }} ist im {{ site.data.version.datum_de }} erschienen; was sich geändert hat, steht [in den Neuigkeiten]({{ site.data.version.beitrag | relative_url }}) und im [Changelog](https://github.com/coneda/kor/blob/master/CHANGELOG.md).
 
 </section>
 

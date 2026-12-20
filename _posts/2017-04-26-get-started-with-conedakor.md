@@ -7,6 +7,7 @@ categories: ["Aktuelles"]
 tags: ["Start"]
 permalink: /get-started-with-conedakor/
 description: "Thanks to Leo Zorc for this pretty nice clip!"
+veraltet: "Das Video zeigt eine ältere Version von ConedaKOR."
 ---
 
 Thanks to [Leo Zorc](https://twitter.com/leozorc) for this pretty nice clip!

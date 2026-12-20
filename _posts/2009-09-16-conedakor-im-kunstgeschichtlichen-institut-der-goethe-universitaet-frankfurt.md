@@ -9,7 +9,7 @@ permalink: /conedakor-im-kunstgeschichtlichen-institut-der-goethe-universitaet-f
 description: "Das Kunstgeschichtliche Institut der Goethe-Universität Frankfurt ist eine wissenschaftliche Einrichtung zur Lehre und Forschung der Kunstgeschichte, Kunsttheorie und deren …"
 ---
 
-Das [Kunstgeschichtliche Institut der Goethe-Universität Frankfurt](http://kunst.uni-frankfurt.de) ist eine wissenschaftliche Einrichtung zur Lehre und Forschung der Kunstgeschichte, Kunsttheorie und deren Methoden. Die Forschungsschwerpunkte decken Epochen und Stile der bildenden Kunst vom Mittelalter bis zur modernen Kunst in den Gattungen Malerei, Skulptur, Architektur, Buchkunst, Film, Fotografie und Neue Medien ab.
+Das [Kunstgeschichtliche Institut der Goethe-Universität Frankfurt](https://www.kunst.uni-frankfurt.de/) ist eine wissenschaftliche Einrichtung zur Lehre und Forschung der Kunstgeschichte, Kunsttheorie und deren Methoden. Die Forschungsschwerpunkte decken Epochen und Stile der bildenden Kunst vom Mittelalter bis zur modernen Kunst in den Gattungen Malerei, Skulptur, Architektur, Buchkunst, Film, Fotografie und Neue Medien ab.
 
 Für den Einsatz in Forschung und Lehre wird hier seit September 2009 ConedaKOR eingesetzt.
 

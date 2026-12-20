@@ -5,7 +5,12 @@ layout: default
   <div class="auftakt__text">
     <h1>{{ page.ueberschrift }}</h1>
     <p class="auftakt__lead">{{ page.lead }}</p>
-    <p class="auftakt__version">{{ page.version_text }}</p>
+    {%- assign v = site.data.version -%}
+    {%- if page.lang == "en" %}
+    <p class="auftakt__version">Current version: <a href="{{ v.release }}">{{ v.nummer }}</a> ({{ v.datum_en }})</p>
+    {%- else %}
+    <p class="auftakt__version">Aktuelle Version: <a href="{{ v.beitrag | relative_url }}">{{ v.nummer }}</a> ({{ v.datum_de }})</p>
+    {%- endif %}
   </div>
   {% include graph.html lang=page.lang %}
 </section>

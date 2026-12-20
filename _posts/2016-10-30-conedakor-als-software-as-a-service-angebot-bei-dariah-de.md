@@ -13,7 +13,7 @@ ConedaKOR steht ab sofort als neues Dienste-Angebot im Rahmen von [DARIAH-DE –
 
 Unser besonderer Dank geht an die DARIAH eHumanities Infrastructure Service Unit!
 
-[Mehr dazu.](http://dhd-blog.org/?p=7268)
+[Mehr dazu.](https://dhd-blog.org/blog/2016/10/conedakor-als-software-as-a-service-angebot-bei-dariah-de/)
 
 [![DARIAH-DE]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0-300x136.jpg)]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0.jpg)
 
