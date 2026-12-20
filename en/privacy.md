@@ -5,13 +5,19 @@ title: Privacy policy
 permalink: /en/privacy/
 ---
 
-<!-- TODO: add the postal address. Have the text reviewed before publication. -->
-
 This is an English translation of the [Datenschutzerklärung]({{ '/datenschutz/' | relative_url }}){: lang="de" hreflang="de"}. Only the German version is legally binding.
 
 ## 1. Controllers
 
-Moritz Schepp and Thorsten Wübbena are responsible for the processing of personal data on this website. Email: [info@coneda.net](mailto:info@coneda.net).
+Moritz Schepp and Thorsten Wübbena are responsible for the processing of personal data on this website.
+
+Postal address:  
+Thorsten Wübbena  
+c/o Leibniz Institute of European History (IEG)  
+Alte Universitätsstrasse 19  
+55116 Mainz  
+Germany  
+Email: [info@coneda.net](mailto:info@coneda.net)
 
 ## 2. Hosting via GitHub Pages
 
