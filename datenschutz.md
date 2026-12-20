@@ -31,3 +31,5 @@ Diese Website verlinkt unter anderem auf GitHub, YouTube, Vimeo und Websites von
 Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f (Art. 21). Wenden Sie sich dafür an [info@coneda.net](mailto:info@coneda.net). Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO).
 
 Stand: Dezember 2026
+
+English version: [Privacy policy]({{ '/en/privacy/' | relative_url }}){: lang="en" hreflang="en"}

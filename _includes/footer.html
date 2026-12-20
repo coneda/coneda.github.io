@@ -16,8 +16,13 @@
     </div>
     <div>
       <p class="fuss__titel">{% if sprache == "en" %}Legal{% else %}Rechtliches{% endif %}</p>
-      <p><a href="{{ '/impressum/' | relative_url }}"{% if sprache == "en" %} lang="de"{% endif %}>Impressum</a><br>
-      <a href="{{ '/datenschutz/' | relative_url }}"{% if sprache == "en" %} lang="de"{% endif %}>Datenschutzerklärung</a><br>
+      {% if sprache == "en" %}
+      <p><a href="{{ '/en/imprint/' | relative_url }}">Legal notice</a><br>
+      <a href="{{ '/en/privacy/' | relative_url }}">Privacy policy</a><br>
+      {% else %}
+      <p><a href="{{ '/impressum/' | relative_url }}">Impressum</a><br>
+      <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzerklärung</a><br>
+      {% endif %}
       <a href="{{ '/feed.xml' | relative_url }}">{% if sprache == "en" %}News feed (German){% else %}Neuigkeiten als Feed{% endif %}</a></p>
     </div>
   </div>
