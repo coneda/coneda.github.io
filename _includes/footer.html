@@ -1,0 +1,24 @@
+{%- assign sprache = page.lang | default: site.lang -%}
+<footer class="fuss">
+  <div class="fuss__innen">
+    <div>
+      <p class="fuss__titel">ConedaKOR</p>
+      {% if sprache == "en" %}
+      <p>Free software under the <a href="https://github.com/coneda/kor/blob/master/LICENSE">AGPL-3.0</a>, developed on <a href="https://github.com/coneda/kor">GitHub</a>.</p>
+      {% else %}
+      <p>Freie Software unter der <a href="https://github.com/coneda/kor/blob/master/LICENSE">AGPL-3.0</a>, entwickelt auf <a href="https://github.com/coneda/kor">GitHub</a>.</p>
+      {% endif %}
+    </div>
+    <div>
+      <p class="fuss__titel">{% if sprache == "en" %}Contact{% else %}Kontakt{% endif %}</p>
+      <p><a href="mailto:info@coneda.net">info@coneda.net</a><br>
+      <a href="https://github.com/coneda/kor/issues">{% if sprache == "en" %}Report a bug{% else %}Fehler melden{% endif %}</a></p>
+    </div>
+    <div>
+      <p class="fuss__titel">{% if sprache == "en" %}Legal{% else %}Rechtliches{% endif %}</p>
+      <p><a href="{{ '/impressum/' | relative_url }}"{% if sprache == "en" %} lang="de"{% endif %}>Impressum</a><br>
+      <a href="{{ '/datenschutz/' | relative_url }}"{% if sprache == "en" %} lang="de"{% endif %}>Datenschutzerklärung</a><br>
+      <a href="{{ '/feed.xml' | relative_url }}">{% if sprache == "en" %}News feed (German){% else %}Neuigkeiten als Feed{% endif %}</a></p>
+    </div>
+  </div>
+</footer>

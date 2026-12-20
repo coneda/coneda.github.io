@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<section class="auftakt">
+  <div class="auftakt__text">
+    <h1>{{ page.ueberschrift }}</h1>
+    <p class="auftakt__lead">{{ page.lead }}</p>
+    <p class="auftakt__version">{{ page.version_text }}</p>
+  </div>
+  {% include graph.html lang=page.lang %}
+</section>
+<div class="start">
+{{ content }}
+</div>

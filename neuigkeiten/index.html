@@ -1,0 +1,28 @@
+---
+layout: default
+title: Neuigkeiten
+permalink: /neuigkeiten/
+redirect_from:
+  - /category/aktuelles/
+  - /category/neue-features/
+---
+<section class="archiv">
+  <h1>Neuigkeiten</h1>
+  {%- assign jahre = site.posts | group_by_exp: "beitrag", "beitrag.date | date: '%Y'" -%}
+  {%- for jahr in jahre %}
+  <div class="archiv__jahr">
+    <h2>{{ jahr.name }}</h2>
+    <ul class="archiv__liste">
+      {%- for beitrag in jahr.items %}
+      <li>
+        <a href="{{ beitrag.url | relative_url }}">{{ beitrag.title }}</a>
+        <p class="meta">{% include datum.html date=beitrag.date %}{% if beitrag.author and beitrag.author != "" %}, {{ beitrag.author }}{% endif %}</p>
+        {%- if beitrag.description %}
+        <p>{{ beitrag.description }}</p>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>

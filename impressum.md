@@ -1,0 +1,19 @@
+---
+layout: page
+title: Impressum
+permalink: /impressum/
+---
+
+<!-- TODO: Postanschrift ergänzen. § 18 Abs. 1 MStV verlangt Name und Anschrift. -->
+
+**Angaben gemäß § 18 Abs. 1 MStV**  
+Moritz Schepp und Thorsten Wübbena  
+E-Mail: [info@coneda.net](mailto:info@coneda.net)
+
+**Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV**  
+Moritz Schepp und Thorsten Wübbena  
+E-Mail: [info@coneda.net](mailto:info@coneda.net)
+
+Abbildungen auf dieser Website stehen, soweit nicht anders angegeben, unter der Lizenz [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de/).
+
+Datenschutzerklärung: [{{ site.url }}/datenschutz/]({{ '/datenschutz/' | relative_url }})

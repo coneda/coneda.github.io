@@ -1,0 +1,155 @@
+/* ConedaKOR – Website
+   Farben: Schwarz und Weiß aus dem Logo, KOR-Orange als einziger Akzent.
+   Schriften: Barlow (Überschriften, Navigation; nahe am Logo), Literata (Lesetext).
+   Beide Schriften liegen im Repository, es werden keine externen Dienste geladen. */
+
+@font-face { font-family: "Barlow"; font-weight: 300; font-style: normal; font-display: swap; src: url("../fonts/barlow-latin-300-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/barlow-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/barlow-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Literata"; font-weight: 200 900; font-style: normal; font-display: swap; src: url("../fonts/literata-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Literata"; font-weight: 200 900; font-style: italic; font-display: swap; src: url("../fonts/literata-latin-wght-italic.woff2") format("woff2"); }
+
+:root {
+  --papier: #ffffff;
+  --tinte: #000000;
+  --grafit: #55534f;
+  --linie: #d8d6d0;
+  --flaeche: #f1f2f2;
+  --kor: #c8391a;
+  --serif: "Literata", Georgia, "Times New Roman", serif;
+  --sans: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --mass: 40rem;
+  --breit: 72rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+img, video { max-width: 100%; height: auto; }
+
+a { color: inherit; text-decoration-line: underline; text-decoration-color: var(--kor); text-decoration-thickness: 0.09em; text-underline-offset: 0.18em; }
+a:hover { color: var(--kor); }
+:focus-visible { outline: 3px solid var(--kor); outline-offset: 3px; }
+main:focus { outline: none; }
+
+h1, h2, h3, h4 { font-family: var(--sans); line-height: 1.15; margin: 2.2em 0 0.6em; }
+h1 { font-weight: 300; font-size: clamp(2.2rem, 4.5vw, 3.4rem); letter-spacing: -0.01em; margin-top: 0; }
+h2 { font-weight: 600; font-size: 1.55rem; }
+h3 { font-weight: 600; font-size: 1.25rem; }
+h4 { font-weight: 600; font-size: 1.05rem; }
+
+p, ul, ol, blockquote, pre { margin: 0 0 1.1em; }
+
+blockquote { margin-left: 0; padding-left: 1.2rem; border-left: 3px solid var(--tinte); color: var(--grafit); }
+code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.88em; }
+pre { background: var(--flaeche); padding: 1rem 1.2rem; overflow-x: auto; line-height: 1.45; }
+:not(pre) > code { background: var(--flaeche); padding: 0.1em 0.3em; }
+hr { border: 0; border-top: 1px solid var(--linie); margin: 2.5rem 0; }
+
+/* Sprunglink */
+.skip { position: absolute; left: 1rem; top: -4rem; background: var(--tinte); color: var(--papier); padding: 0.6rem 1rem; font-family: var(--sans); z-index: 10; }
+.skip:focus { top: 1rem; }
+
+/* Kopf: das Logo als schwarzer Block, daneben die Navigation */
+.kopf { border-bottom: 1px solid var(--linie); }
+.kopf__innen { max-width: var(--breit); margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: flex-end; gap: 2.5rem; }
+.marke { display: block; flex: none; line-height: 0; }
+.marke img { width: 7.5rem; height: auto; }
+.navigation ul { list-style: none; margin: 0; padding: 0 0 0.9rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; }
+.navigation a { font-family: var(--sans); font-weight: 400; font-size: 1.05rem; text-decoration: none; padding: 0.2rem 0; border-bottom: 3px solid transparent; }
+.navigation a:hover { color: var(--tinte); border-bottom-color: var(--linie); }
+.navigation a[aria-current="page"] { border-bottom-color: var(--kor); }
+.navigation a.extern::after { content: "\2197" / ""; margin-left: 0.2em; font-size: 0.85em; color: var(--grafit); }
+
+main { display: block; }
+
+/* Textspalte für Seiten und Beiträge */
+.spalte { max-width: var(--mass); margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.text > :first-child { margin-top: 0; }
+.text img { display: block; margin: 1.6rem 0 0.4rem; }
+.text video { display: block; width: 100%; margin: 1.6rem 0 0.4rem; background: var(--tinte); }
+.text em:only-child { color: var(--grafit); font-size: 0.95rem; }
+
+.zurueck { font-family: var(--sans); margin-bottom: 1.5rem; }
+.meta { font-family: var(--sans); color: var(--grafit); margin-top: -0.2rem; margin-bottom: 2rem; }
+.schlagwoerter { font-family: var(--sans); color: var(--grafit); border-top: 1px solid var(--linie); padding-top: 1rem; margin-top: 2.5rem; }
+
+.blaettern { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; font-family: var(--sans); }
+.blaettern a { text-decoration: none; display: block; line-height: 1.3; }
+.blaettern span { display: block; color: var(--grafit); font-size: 0.95rem; margin-bottom: 0.2rem; }
+.blaettern__neu { grid-column: 2; text-align: right; }
+
+/* Startseite */
+.auftakt { max-width: var(--breit); margin: 0 auto; padding: 4rem 1.5rem 3rem; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
+.auftakt h1 { margin-bottom: 1.2rem; }
+.auftakt__lead { font-size: 1.25rem; line-height: 1.6; max-width: 34rem; }
+.auftakt__version { font-family: var(--sans); color: var(--grafit); }
+.graph { margin: 0; }
+.graph svg { width: 100%; height: auto; display: block; }
+.graph__kanten line { stroke: var(--tinte); stroke-width: 1.5; }
+.graph__knoten circle { fill: var(--tinte); }
+.graph__knoten .graph__betont { fill: var(--kor); }
+.graph__namen text { font-family: var(--sans); font-weight: 600; font-size: 19px; fill: var(--tinte); }
+.graph__kantentext text { font-family: var(--serif); font-style: italic; font-size: 14px; fill: var(--grafit); }
+
+/* Abschnitte: Überschrift links, Text rechts, getrennt durch eine Linie */
+.start { max-width: var(--breit); margin: 0 auto; padding: 0 1.5rem 4rem; }
+.start section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 3rem; border-top: 1px solid var(--tinte); padding-top: 1rem; margin-top: 2.5rem; }
+.start section > h2 { grid-column: 1; grid-row: 1 / span 20; margin: 0; }
+.start section > :not(h2) { grid-column: 2; max-width: var(--mass); }
+.start ul { padding-left: 1.2rem; }
+.start li { margin-bottom: 0.4rem; }
+.start li::marker { color: var(--kor); }
+.start .hinweis { max-width: var(--mass); margin: 3rem 0 0 calc((100% - 3rem) / 3 + 3rem); background: var(--flaeche); padding: 1.2rem 1.4rem; }
+.start .hinweis p { margin: 0; }
+
+/* Neuigkeiten: Jahre als Knoten auf einer Linie */
+.archiv { max-width: 56rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.archiv__jahr { display: grid; grid-template-columns: 7rem minmax(0, 1fr); column-gap: 2rem; }
+.archiv__jahr h2 { margin: 0; padding-top: 0.15rem; font-weight: 300; font-size: 1.9rem; position: relative; }
+.archiv__liste { list-style: none; margin: 0; padding: 0 0 2.5rem 2rem; border-left: 1.5px solid var(--tinte); position: relative; }
+.archiv__liste::before { content: ""; position: absolute; left: -0.55rem; top: 0.75rem; width: 1rem; height: 1rem; border-radius: 50%; background: var(--tinte); }
+.archiv__jahr:first-of-type .archiv__liste::before { background: var(--kor); }
+.archiv__liste li { margin-bottom: 1.6rem; }
+.archiv__liste a { font-family: var(--sans); font-weight: 600; font-size: 1.2rem; line-height: 1.3; text-decoration: none; }
+.archiv__liste a:hover { text-decoration: underline; text-decoration-color: var(--kor); }
+.archiv__liste .meta { margin: 0.2rem 0 0.3rem; font-size: 0.95rem; }
+.archiv__liste p { margin: 0; font-size: 1rem; }
+
+/* Fuß */
+.fuss { border-top: 1px solid var(--tinte); font-family: var(--sans); }
+.fuss__innen { max-width: var(--breit); margin: 0 auto; padding: 2rem 1.5rem 3rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.fuss p { margin: 0 0 0.4rem; }
+.fuss__titel { font-weight: 600; }
+
+/* Schmale Bildschirme */
+@media (max-width: 52rem) {
+  .kopf__innen { flex-direction: column; align-items: flex-start; gap: 1rem; padding-top: 1rem; }
+  .marke img { width: 6rem; }
+  .auftakt { grid-template-columns: 1fr; padding-top: 2.5rem; gap: 1.5rem; }
+  .auftakt__lead { font-size: 1.125rem; }
+  .start section { grid-template-columns: 1fr; }
+  .start section > h2 { grid-row: auto; margin-bottom: 0.8rem; }
+  .start section > :not(h2) { grid-column: 1; }
+  .start .hinweis { margin-left: 0; }
+  .archiv__jahr { grid-template-columns: 1fr; }
+  .archiv__jahr h2 { margin-bottom: 0.8rem; }
+  .fuss__innen { grid-template-columns: 1fr; gap: 1rem; }
+  .blaettern { grid-template-columns: 1fr; }
+  .blaettern__neu { grid-column: 1; text-align: left; }
+}
+
+@media print {
+  .kopf, .fuss, .blaettern, .skip { display: none; }
+  a { text-decoration: none; }
+}

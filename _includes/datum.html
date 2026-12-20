@@ -1,0 +1,4 @@
+{%- assign d = include.date -%}
+{%- assign m = d | date: "%-m" | minus: 1 -%}
+<time datetime="{{ d | date_to_xmlschema }}">{{ d | date: "%-d" }}. {{ site.data.monate[m] }} {{ d | date: "%Y" }}</time>
+{%- comment -%} Datum auf Deutsch, z. B. „27. Januar 2021" {%- endcomment -%}

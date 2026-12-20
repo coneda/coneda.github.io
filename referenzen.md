@@ -1,0 +1,19 @@
+---
+layout: page
+title: Referenzen
+permalink: /referenzen/
+---
+
+ConedaKOR wird oder wurde unter anderem an diesen Einrichtungen eingesetzt:
+
+- Deutsches Forum für Kunstgeschichte Paris / Centre allemand d’histoire de l’art Paris
+- Institut für Geschichte und Theorie der Architektur (GTA), ETH Zürich
+- Institut für Kunstgeschichte der Universität des Saarlandes, Saarbrücken
+- Kunstgeschichtliches Institut der Goethe-Universität, Frankfurt am Main
+- Kunsthistorisches Institut der Universität Zürich
+- Kunsthistorisches Institut in Florenz – Max-Planck-Institut
+- Leibniz-Institut für Europäische Geschichte (IEG), Mainz
+- Max Weber Stiftung, Bonn
+- Oswin-Köhler-Archiv, Frankfurt am Main
+- Ruhr-Universität Bochum
+- Textdatenbank und Wörterbuch des Klassischen Maya, Bonn

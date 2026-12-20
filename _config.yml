@@ -1,0 +1,41 @@
+# Website von ConedaKOR – gebaut mit Jekyll für GitHub Pages
+title: ConedaKOR
+description: Graphbasierte Datenbank für Sammlungen der bildbasierten Kultur- und Geisteswissenschaften
+lang: de
+logo: /assets/img/icon-512.png
+
+# Adresse der fertigen Website. Zum Testen unter <name>.github.io/<repository>/
+# baseurl auf "/<repository>" setzen und nach dem Umzug auf coneda.net wieder auf "".
+url: "https://coneda.net"
+baseurl: ""
+
+timezone: Europe/Berlin
+permalink: /:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-redirect-from
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache

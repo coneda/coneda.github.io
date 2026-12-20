@@ -1,0 +1,30 @@
+# Hauptnavigation. "extern: true" öffnet keine neue Seite, kennzeichnet aber Links nach außen.
+de:
+  - titel: Über ConedaKOR
+    url: /
+  - titel: Neuigkeiten
+    url: /neuigkeiten/
+  - titel: Referenzen
+    url: /referenzen/
+  - titel: Dokumentation
+    url: https://github.com/coneda/kor/blob/master/docs/overview.md
+    extern: true
+  - titel: Quellcode
+    url: https://github.com/coneda/kor
+    extern: true
+  - titel: English
+    url: /en/
+    sprache: en
+
+en:
+  - titel: About ConedaKOR
+    url: /en/
+  - titel: Documentation
+    url: https://github.com/coneda/kor/blob/master/docs/overview.md
+    extern: true
+  - titel: Source code
+    url: https://github.com/coneda/kor
+    extern: true
+  - titel: Deutsch
+    url: /
+    sprache: de
