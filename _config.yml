@@ -18,13 +18,9 @@ kramdown:
   hard_wrap: false
 
 plugins:
-  - jekyll-feed
   - jekyll-sitemap
   - jekyll-seo-tag
   - jekyll-redirect-from
-
-feed:
-  path: feed.xml
 
 defaults:
   - scope:

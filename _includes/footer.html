@@ -18,12 +18,11 @@
       <p class="fuss__titel">{% if sprache == "en" %}Legal{% else %}Rechtliches{% endif %}</p>
       {% if sprache == "en" %}
       <p><a href="{{ '/en/imprint/' | relative_url }}">Legal notice</a><br>
-      <a href="{{ '/en/privacy/' | relative_url }}">Privacy policy</a><br>
+      <a href="{{ '/en/privacy/' | relative_url }}">Privacy policy</a></p>
       {% else %}
       <p><a href="{{ '/impressum/' | relative_url }}">Impressum</a><br>
-      <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzerklärung</a><br>
+      <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzerklärung</a></p>
       {% endif %}
-      <a href="{{ '/feed.xml' | relative_url }}">{% if sprache == "en" %}News feed (German){% else %}Neuigkeiten als Feed{% endif %}</a></p>
     </div>
   </div>
 </footer>
