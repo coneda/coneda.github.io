@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Datenschutzerklärung
+description: "So geht coneda.net mit personenbezogenen Daten um: Bereitstellung über GitHub Pages, keine Cookies, keine Reichweitenmessung."
 permalink: /datenschutz/
 uebersetzung: /en/privacy/
 ---
@@ -12,7 +13,7 @@ Verantwortlich für die Datenverarbeitung auf dieser Website sind Moritz Schepp 
 Postanschrift:  
 Thorsten Wübbena  
 c/o Leibniz-Institut für Europäische Geschichte (IEG)  
-Alte Universitätsstrasse 19  
+Alte Universitätsstraße 19  
 55116 Mainz  
 Deutschland  
 E-Mail: [info@coneda.net](mailto:info@coneda.net)

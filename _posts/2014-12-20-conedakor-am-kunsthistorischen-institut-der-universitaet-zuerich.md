@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Forschung", "Universität", "Zürich"]
 permalink: /conedakor-am-kunsthistorischen-institut-der-universitaet-zuerich/
-description: "„Mudejarismo und maurisches Revival in Europa. Transkultureller Austausch zwischen Muslimen, Christen und Juden in der Architektur des Mittelalters und der Neuzeit“ heißt ein …"
+description: "Ein Forschungsprojekt der Universität Zürich zum maurischen Revival in Europa setzt seit dem Start auf ConedaKOR."
 ---
 
 „Mudejarismo und maurisches Revival in Europa. Transkultureller Austausch zwischen Muslimen, Christen und Juden in der Architektur des Mittelalters und der Neuzeit“ heißt ein Forschungsprojekt am Kunsthistorischen Institut der Universität Zürich. Das Kooperations- und Rechercheportal wird vom Schweizer Nationalfonds (SNF) finanziert und von einem Team aus den Disziplinen Kunstgeschichte und Islamwissenschaft um Prof. Dr. Francine Giese (KHIST) geleitet.

@@ -4,9 +4,9 @@ title: "ConedaKOR als „Software as a Service“-Angebot bei DARIAH-DE"
 date: 2016-10-30 17:05:46 +0100
 author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
-tags: ["DARIAH-DE", "Saas", "Start"]
+tags: ["DARIAH-DE", "SaaS", "Start"]
 permalink: /conedakor-als-software-as-a-service-angebot-bei-dariah-de/
-description: "ConedaKOR steht ab sofort als neues Dienste-Angebot im Rahmen von DARIAH-DE – Digitale Forschungsinfrastruktur für die Geistes- und Kulturwissenschaften zur Verfügung. Unser …"
+description: "ConedaKOR steht ab sofort als neues Dienste-Angebot bei DARIAH-DE zur Verfügung."
 ---
 
 ConedaKOR steht ab sofort als neues Dienste-Angebot im Rahmen von [DARIAH-DE – Digitale Forschungsinfrastruktur für die Geistes- und Kulturwissenschaften](https://de.dariah.eu/) zur Verfügung.
@@ -15,6 +15,6 @@ Unser besonderer Dank geht an die DARIAH eHumanities Infrastructure Service Unit
 
 [Mehr dazu.](https://dhd-blog.org/blog/2016/10/conedakor-als-software-as-a-service-angebot-bei-dariah-de/)
 
-[![DARIAH-DE]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0-300x136.jpg)]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0.jpg)
+[![DARIAH-DE]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0-300x136.jpg){: width="300" height="136"}]({{ site.baseurl }}/wp-content/uploads/2017/05/DARIAH-DE-Logo-mit-deutscher-Unterschrift-CMYK-1.1-700_0.jpg)
 
-[![ConedaKOR]({{ site.baseurl }}/wp-content/uploads/2015/07/130px-Conedakor-logo_horizontal.png)]({{ site.baseurl }}/wp-content/uploads/2015/07/130px-Conedakor-logo_horizontal.png)[![DAASI International]({{ site.baseurl }}/wp-content/uploads/2017/05/daasi.png)]({{ site.baseurl }}/wp-content/uploads/2017/05/daasi.png)
+[![ConedaKOR]({{ site.baseurl }}/wp-content/uploads/2015/07/130px-Conedakor-logo_horizontal.png){: width="130" height="93"}]({{ site.baseurl }}/wp-content/uploads/2015/07/130px-Conedakor-logo_horizontal.png)[![DAASI International]({{ site.baseurl }}/wp-content/uploads/2017/05/daasi.png){: width="103" height="50"}]({{ site.baseurl }}/wp-content/uploads/2017/05/daasi.png)

@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Auszeichnung"]
 permalink: /coneda-erfaehrt-unterstuetzung-durch-den-goethe-unibator/
-description: "Der Goethe-Unibator versteht sich als die „Brutstätte für Innovation“ der Goethe-Universität Frankfurt am Main. Er fördert Studierende, Mitarbeiter und Alumni aller Fachbereiche …"
+description: "Der Goethe-Unibator der Goethe-Universität Frankfurt unterstützt Coneda seit der Gründung 2009."
 ---
 
 Der Goethe-Unibator versteht sich als die „Brutstätte für Innovation“ der Goethe-Universität Frankfurt am Main. Er fördert Studierende, Mitarbeiter und Alumni aller Fachbereiche bei der Umsetzung  wissenschaftlicher Erkenntnisse und daraus entstehender Geschäftsideen zu marktreifen Produkten und Dienstleistungen.

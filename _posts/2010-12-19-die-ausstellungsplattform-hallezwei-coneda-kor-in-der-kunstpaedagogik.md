@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Kunstpädagogik", "Studium", "Universität"]
 permalink: /die-ausstellungsplattform-hallezwei-coneda-kor-in-der-kunstpaedagogik/
-description: "Das Studium der Kunstpädagogik in Frankfurt / Main gliedert sich in die Teilbereiche Fachpraxis, Fachwissenschaft und Fachdidaktik. Im Rahmen der Veranstaltungen zur Fachpraxis …"
+description: "Die Frankfurter Kunstpädagogik präsentiert, dokumentiert und archiviert studentische Arbeiten auf einer Plattform, die auf ConedaKOR aufbaut."
 ---
 
 Das Studium der Kunstpädagogik in Frankfurt / Main gliedert sich in die Teilbereiche Fachpraxis, Fachwissenschaft und Fachdidaktik. Im Rahmen der Veranstaltungen zur Fachpraxis werden von den ca. 450 Studierenden während des gesamten Studiums künstlerische Arbeiten in den Schwerpunktbereichen Grafik, Malerei, Plastik und Neue Medien angefertigt. Über die Institutsausstellung am Semesterende und vereinzelte Kataloge hinaus besteht jedoch keine Möglichkeit für die Studierenden ihre Arbeiten zu zeigen, für das Institut die Arbeiten zu archivieren oder zu dokumentieren, für Außenstehende einen Einblick in die künstlerischen Projekte und praktischen Arbeiten der Kunstpädagogik zu bekommen.
@@ -17,4 +17,4 @@ Durch die digitale und webbasierte Technik werden einfache Recherche und schnell
 
 Die Reflexion, Präsentation und Klassifikation der eigenen künstlerischen Arbeiten, sowie ein Bewusstsein für den Umgang mit digitalen Medien, die Auseinandersetzung mit digitalen Bildkulturen und zudem die schriftliche und gestalterische Vermittlung von Kunstwerken sind zentrale Kompetenzen, die im Studium vermittelt werden sollen. Die Plattform „hallezwei“ knüpft damit an Ziele und Methoden der kunstpädagogischen Lehre an und bietet die Möglichkeit, diese Kompetenzen zu erproben und anzuwenden.
 
-Zentral für das Projekt ist eine moderne Datenbankarchitektur, welche einerseits über komplexe Eintragsstruktur, Dateihandling, Rechteverwaltung, etc. verfügt, um den Anforderungen an professionelle Archivierung gerecht zu werden und die andererseits eine moderne und ansprechende Oberfläche mit einfacher Bedienung und hoher Benutzerfreundlichkeit bietet. Nach einer Vorauswahl habe sich die Projektverantwortlichen daher für ConedaKOR entschieden.
+Zentral für das Projekt ist eine moderne Datenbankarchitektur, welche einerseits über komplexe Eintragsstruktur, Dateihandling, Rechteverwaltung, etc. verfügt, um den Anforderungen an professionelle Archivierung gerecht zu werden und die andererseits eine moderne und ansprechende Oberfläche mit einfacher Bedienung und hoher Benutzerfreundlichkeit bietet. Nach einer Vorauswahl haben sich die Projektverantwortlichen daher für ConedaKOR entschieden.

@@ -2,6 +2,7 @@
 layout: post
 title: "Get started with ConedaKOR"
 date: 2017-04-26 14:43:30 +0200
+textsprache: en
 author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Start"]

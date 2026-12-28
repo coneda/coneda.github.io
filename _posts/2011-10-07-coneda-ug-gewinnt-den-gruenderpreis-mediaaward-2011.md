@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Auszeichnung"]
 permalink: /coneda-ug-gewinnt-den-gruenderpreis-mediaaward-2011/
-description: "Aus der Begründung: „Die Jury war überzeugt von der Typographie und dem hochwertigen Design“. Der MediaAward wird seit 2002 alljährlich von HOCHSPRUNG verliehen, einer Initiative …"
+description: "Coneda gewinnt den MediaAward 2011, einen Gründerpreis für hochschulnahe Unternehmen."
 ---
 
 Aus der Begründung:  

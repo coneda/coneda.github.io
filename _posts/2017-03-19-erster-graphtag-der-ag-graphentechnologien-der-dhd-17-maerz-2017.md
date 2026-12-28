@@ -6,13 +6,13 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["CIDOC CRM", "Entität", "Graph", "Vortrag"]
 permalink: /erster-graphtag-der-ag-graphentechnologien-der-dhd-17-maerz-2017/
-description: "Nach der Tagung „Graphentechnologien. Neue Perspektiven für die Digital Humanities“ im Januar in Mainz und noch ganz unter dem Eindruck der inspirierenden Einzelgespräche auf der …"
+description: "Beim ersten GraphTag der AG Graphentechnologien präsentierte Moritz Schepp den ConedaKOR-Entitätseditor."
 ---
 
-Nach der Tagung „[Graphentechnologien. Neue Perspektiven für die Digital Humanities]({{ site.baseurl }}/tagung-graphentechnologien-in-mainz/)“ im Januar in Mainz und noch ganz unter dem Eindruck der inspirierenden Einzelgespräche auf der DHd 2017 in Bern sollte das Thema „Graphdatenbanken“ zeitnah in einem nicht öffentlichen Rundgespräch der AG Graphentechnologien (DHd) weiter vertieft werden. Ziel bei diesem Treffen war das Zusammenbringen der „Player“, die Graph-Systeme im geisteswissenschaftlichen Umfeld (hier speziell auch Geschichte/ Kunstgeschichte) einsetzen und/oder eigene Systeme (nativ oder hybrid) entwickeln.
+Nach der Tagung „[Graphentechnologien. Neue Perspektiven für die Digital Humanities]({{ site.baseurl }}/tagung-graphentechnologien-in-mainz/)“ im Januar in Mainz und noch ganz unter dem Eindruck der inspirierenden Einzelgespräche auf der DHd 2017 in Bern sollte das Thema „Graphdatenbanken“ zeitnah in einem nicht öffentlichen Rundgespräch der AG Graphentechnologien (DHd) weiter vertieft werden. Ziel bei diesem Treffen war das Zusammenbringen der „Player“, die Graph-Systeme im geisteswissenschaftlichen Umfeld (hier speziell auch Geschichte/Kunstgeschichte) einsetzen und/oder eigene Systeme (nativ oder hybrid) entwickeln.
 
 Unter dem Thema „CIDOC-CRM als Informationszwischenschicht“ präsentierte Moritz Schepp den ConedaKOR-Entitätseditor.
 
-[![Der Entitätseditor von ConedaKOR]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity-300x196.png)]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity.png)
+[![Der Entitätseditor von ConedaKOR]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity-300x196.png){: width="300" height="196"}]({{ site.baseurl }}/wp-content/uploads/2017/05/Entity.png)
 
 Die damalige Veranstaltungsseite ist nicht mehr online.

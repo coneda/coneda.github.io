@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Neuigkeiten
+description: "Neuigkeiten zu ConedaKOR seit 2009: Versionen, Projekte, Workshops und Vorträge."
 permalink: /neuigkeiten/
 redirect_from:
   - /category/aktuelles/
@@ -15,10 +16,10 @@ redirect_from:
     <ul class="archiv__liste">
       {%- for beitrag in jahr.items %}
       <li>
-        <a href="{{ beitrag.url | relative_url }}">{{ beitrag.title }}</a>
+        <a href="{{ beitrag.url | relative_url }}"{% if beitrag.textsprache %} lang="{{ beitrag.textsprache }}"{% endif %}>{{ beitrag.title }}</a>
         <p class="meta">{% include datum.html date=beitrag.date %}{% if beitrag.author and beitrag.author != "" %}, {{ beitrag.author }}{% endif %}</p>
         {%- if beitrag.description %}
-        <p>{{ beitrag.description }}</p>
+        <p{% if beitrag.textsprache %} lang="{{ beitrag.textsprache }}"{% endif %}>{{ beitrag.description }}</p>
         {%- endif %}
       </li>
       {%- endfor %}

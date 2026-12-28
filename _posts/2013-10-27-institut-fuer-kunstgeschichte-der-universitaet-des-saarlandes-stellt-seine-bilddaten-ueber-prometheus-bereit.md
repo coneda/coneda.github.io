@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Export", "Feature", "prometheus"]
 permalink: /institut-fuer-kunstgeschichte-der-universitaet-des-saarlandes-stellt-seine-bilddaten-ueber-prometheus-bereit/
-description: "Nachdem die ConedaKOR-Installation ja bereits seit 2009 läuft (s.a. hier), speist das Saarbrücker Institut seine Bilddaten nun auch über ConedaKOR in das Verbundsystem prometheus …"
+description: "Das Saarbrücker Institut für Kunstgeschichte speist seine Bilddaten nun über ConedaKOR in das Verbundsystem prometheus ein."
 ---
 
 Nachdem die ConedaKOR-Installation ja bereits seit 2009 läuft (s.a. [hier]({{ site.baseurl }}/conedakor-im-institut-fuer-kunstgeschichte-der-universitaet-des-saarlandes/)), speist das Saarbrücker Institut seine Bilddaten nun auch über ConedaKOR in das Verbundsystem [prometheus](https://prometheus-bildarchiv.de/) ein.

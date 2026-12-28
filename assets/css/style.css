@@ -87,6 +87,7 @@ main { display: block; }
 .blaettern { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem; font-family: var(--sans); }
 .blaettern a { text-decoration: none; display: block; line-height: 1.3; }
 .blaettern span { display: block; color: var(--grafit); font-size: 0.95rem; margin-bottom: 0.2rem; }
+.blaettern b { font-weight: inherit; }
 .blaettern__neu { grid-column: 2; text-align: right; }
 
 /* Startseite */
@@ -110,6 +111,11 @@ main { display: block; }
 .start ul { padding-left: 1.2rem; }
 .start li { margin-bottom: 0.4rem; }
 .start li::marker { color: var(--kor); }
+.start li > ul { margin: 0.4rem 0 0; }
+.bildschirmfoto { margin: 0; }
+.start section > .bildschirmfoto { max-width: none; }
+.bildschirmfoto img { display: block; border: 1px solid var(--linie); }
+.bildschirmfoto figcaption { font-family: var(--sans); font-size: 0.95rem; line-height: 1.45; color: var(--grafit); margin-top: 0.7rem; max-width: var(--mass); overflow-wrap: anywhere; }
 .start .hinweis { max-width: var(--mass); margin: 3rem 0 0 calc((100% - 3rem) / 3 + 3rem); background: var(--flaeche); padding: 1.2rem 1.4rem; }
 .start .hinweis p { margin: 0; }
 .veraltet { background: var(--flaeche); border-left: 4px solid var(--kor); padding: 1rem 1.2rem; margin: 0 0 2rem; font-family: var(--sans); }

@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Graph", "Vortrag"]
 permalink: /tagung-graphentechnologien-in-mainz/
-description: "Am 19. und 20. Januar fand in der Akademie der Wissenschaften und der Literatur in Mainz eine Tagung zu Graphentechnologien in den digitalen Geisteswissenschaften statt. Wir waren …"
+description: "In der Mainzer Akademie der Wissenschaften und der Literatur haben wir ConedaKOR auf einer Tagung zu Graphentechnologien vorgestellt."
 ---
 
 Am 19. und 20. Januar fand in der Akademie der Wissenschaften und der Literatur in Mainz eine Tagung zu [Graphentechnologien in den digitalen Geisteswissenschaften](https://web.archive.org/web/20190406081446/http://www.digitale-akademie.de/forschung/graphentechnologien/tagung-graphentechnologien/) statt. Wir waren mit ConedaKOR vertreten und haben in Session 4 „Bild und Graph“ vorgetragen.

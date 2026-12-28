@@ -2,6 +2,7 @@
 layout: page
 lang: en
 title: References
+description: Universities, research institutes and archives that use or have used ConedaKOR.
 permalink: /en/references/
 uebersetzung: /referenzen/
 ---

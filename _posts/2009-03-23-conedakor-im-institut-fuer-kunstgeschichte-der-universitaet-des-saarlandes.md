@@ -6,12 +6,11 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: []
 permalink: /conedakor-im-institut-fuer-kunstgeschichte-der-universitaet-des-saarlandes/
-description: "Das Institut für Kunstgeschichte der Universität des Saarlandes ermöglicht ein fundiertes Studium der europäischen Kunst- und Architekturgeschichte vom frühen Mittelalter bis zur …"
+description: "Das Institut für Kunstgeschichte der Universität des Saarlandes baut seit März 2009 einen neuen Bildbestand mit ConedaKOR auf."
 ---
 
 Das Institut für Kunstgeschichte der Universität des Saarlandes ermöglicht ein fundiertes Studium der europäischen Kunst- und Architekturgeschichte vom frühen Mittelalter bis zur Gegenwart. Dazu gehört auch die Auseinandersetzung mit bildwissenschaftlichen Fragen, die sich unter anderem aus der Ausweitung der herkömmlichen kunstgeschichtlichen Gegenstandsbereiche auf visual culture und Alltagskultur ergeben. Ein weiterer Schwerpunkt ist die regionale Kunstgeschichte.
 
-Seit März 2009 legt das Institut einen neuen Bildbestand an. Coneda hat dafür mit ConedaKOR die erste Bilddatenbank vor Ort eingerichtet – individuell nach den Ideen und Bedürfnissen des Instituts. *  
-*
+Seit März 2009 legt das Institut einen neuen Bildbestand an. Coneda hat dafür mit ConedaKOR die erste Bilddatenbank vor Ort eingerichtet – individuell nach den Ideen und Bedürfnissen des Instituts.
 
 URL: bdb.kunstgeschichte.uni-saarland.de (nicht mehr online, [Archivversion](https://web.archive.org/web/20190729145722/http://bdb.kunstgeschichte.uni-saarland.de/))

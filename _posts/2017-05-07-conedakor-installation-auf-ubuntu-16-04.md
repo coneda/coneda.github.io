@@ -6,11 +6,11 @@ author: "Moritz Schepp"
 categories: ["Aktuelles"]
 tags: ["Installation", "Start", "Ubuntu"]
 permalink: /conedakor-installation-auf-ubuntu-16-04/
-description: "Die Installation auf einem Ubuntu 16.04 gelingt besonders leicht, weil die Version des Phusion Passenger Moduls ausreichend aktuell ist. Wie empfehlen diese Installationsvariante …"
+description: "Schritt für Schritt: So wurde ConedaKOR 2017 auf einem Server mit Ubuntu 16.04 installiert."
 veraltet: "Die Anleitung stammt von 2017; Ubuntu 16.04 und die genannten Programmversionen werden nicht mehr unterstützt."
 ---
 
-Die Installation auf einem Ubuntu 16.04 gelingt besonders leicht, weil die Version des Phusion Passenger Moduls ausreichend aktuell ist. Wie empfehlen diese Installationsvariante nur für erfahrene Systemadminsitratoren. Fertige Installationen lassen sich in Form von VirtualBox VMs herunterladen, siehe dazu: [Installation mit VirtualBox Appliance]({{ site.baseurl }}/conedakor-als-virtualbox-appliance/).
+Die Installation auf einem Ubuntu 16.04 gelingt besonders leicht, weil die Version des Phusion Passenger Moduls ausreichend aktuell ist. Wir empfehlen diese Installationsvariante nur für erfahrene Systemadministratoren. Fertige Installationen lassen sich in Form von VirtualBox VMs herunterladen, siehe dazu: [Installation mit VirtualBox Appliance]({{ site.baseurl }}/conedakor-als-virtualbox-appliance/).
 
 Installieren Sie Ubuntu 16.04 und installieren Sie einige Abhängigkeiten:
 
@@ -18,7 +18,7 @@ Installieren Sie Ubuntu 16.04 und installieren Sie einige Abhängigkeiten:
      libcurl4-openssl-dev ruby-dev libxml2-dev libxslt-dev imagemagick \
      libav-tools zip libapache2-mod-passenger apache2 ruby
 
-Erzeugen Sie den Benutzer einen Benutzer unter dem die Applikation später ausgeführt werden soll und berechtigen Sie ihn:
+Erzeugen Sie einen Benutzer, unter dem die Applikation später ausgeführt werden soll, und berechtigen Sie ihn:
 
     useradd -m kor
     mkdir -p /opt/kor
@@ -34,18 +34,18 @@ Installieren Sie das rubygem bundler:
 
     gem install bundler
 
-Clonen Sie das [Github Repository](https://github.com/coneda/kor) in ein Verzeichnis und checken Sie die gewünschte Version aus:
+Klonen Sie das [GitHub-Repository](https://github.com/coneda/kor) in ein Verzeichnis und checken Sie die gewünschte Version aus:
 
     cd /opt/kor
     git clone https://github.com/coneda/kor.git current
     cd current
     git checkout v2.1.0
 
-Installieren Sie nun die Abhängigkeiten mit bundler. Diese werden in einem separaten Installationsverzeichnis vorgehalten und beinflussen nicht die systemweit installierten Gems:
+Installieren Sie nun die Abhängigkeiten mit bundler. Diese werden in einem separaten Installationsverzeichnis vorgehalten und beeinflussen nicht die systemweit installierten Gems:
 
     bundle install --path=/opt/kor/bundle
 
-Erstellen Sie eine Datenbank-Konfiguration aus der mitgelieferten vorlage. Diese muss im Anschluß an Ihre konkrete Datenbank-Server angepasst werden. Wenn Sie mehr erfahren wollen, werfen Sie am besten einen Blick auf die relevante [Dokumentation von Ruby on Rails](https://guides.rubyonrails.org/v4.2/configuring.html#configuring-a-database):
+Erstellen Sie eine Datenbank-Konfiguration aus der mitgelieferten Vorlage. Diese muss im Anschluss an Ihren konkreten Datenbank-Server angepasst werden. Wenn Sie mehr erfahren wollen, werfen Sie am besten einen Blick auf die relevante [Dokumentation von Ruby on Rails](https://guides.rubyonrails.org/v4.2/configuring.html#configuring-a-database):
 
     cp config/database.yml.example config/database.yml
 
@@ -74,7 +74,7 @@ Konfigurieren Sie Apache gemäß folgender Vorlage:
       </Location>
     </VirtualHost>
 
-… und aktivieren Sie das Passsenger Modul:
+… und aktivieren Sie das Passenger-Modul:
 
     a2enmod passenger
     systemctl restart apache2

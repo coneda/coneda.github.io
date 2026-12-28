@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Archiv", "Nachlass"]
 permalink: /das-oswin-koehler-archiv-setzt-auf-conedakor/
-description: "Mehr als 1000 ethnographische Objekte, rund 50.000 Bilddokumente sowie circa 61.000 Meter Viertel-Zoll-Magnetophon-Band an Tondokumenten befinden sich im Oswin-Köhler-Archiv in …"
+description: "Das Oswin-Köhler-Archiv in Frankfurt arbeitet seine Bestände mit „OKA-Online“ in einem Pilotprojekt virtuell auf."
 ---
 
 Mehr als 1000 ethnographische Objekte, rund 50.000 Bilddokumente sowie circa 61.000 Meter Viertel-Zoll-Magnetophon-Band an Tondokumenten befinden sich im Oswin-Köhler-Archiv in Frankfurt am Main. Zu den Objekten gehören Lebensdokumente, Korrespondenzen, Sachakten aus universitärer Tätigkeit, wissenschaftliche Publikationen, Manuskripte, Feldforschungsprotokolle, ethnographische Objekte und getrocknete Pflanzen.  

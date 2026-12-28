@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["DARIAH-DE", "DFK Paris", "Max Weber Stiftung"]
 permalink: /in-zukunft-verbunden-digital-humanities-digitale-forschungsinfrastrukturen-aus-sicht-der-max-weber-stiftung/
-description: "„Bereits etablierte Kooperationen veranschaulichen das ganzheitliche Konzept: So wird die am DFK Paris mitentwickelte Graphdatenbank ConedaKOR von DARIAH als Dienstangebot anderen …"
+description: "Die Max Weber Stiftung nennt ConedaKOR als Beispiel für die Zusammenarbeit mit DARIAH bei digitalen Forschungsinfrastrukturen."
 ---
 
 „Bereits etablierte Kooperationen veranschaulichen das ganzheitliche Konzept: So wird die am DFK Paris mitentwickelte Graphdatenbank ConedaKOR von DARIAH als Dienstangebot anderen Projekten und Einrichtungen zur Verfügung gestellt“

@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Game", "Lehre", "Rechtemanagement", "Studium", "Universität"]
 permalink: /spielend-wissen-eroeffnen-korplay-gestartet/
-description: "Der Umgang mit dem Bild als Gegenstand der Forschung hat sich für den Kunsthistoriker mit den digitalen Reproduktionen gewandelt. Denn nur weil das Kunstwerk digitalisiert ist, …"
+description: "Im Onlinespiel „KORplay“ weisen Spielende den Abbildungen von Kunstwerken ihre Bildrechte zu."
 ---
 
 Der Umgang mit dem Bild als Gegenstand der Forschung hat sich für den Kunsthistoriker mit den digitalen Reproduktionen gewandelt. Denn nur weil das Kunstwerk digitalisiert ist, ist es nicht unbedingt auch frei zugänglich. Zu klären gibt es vorher immer Urheberrechtsfragen.  
@@ -15,4 +15,4 @@ Ein Scharnier zwischen beiden Zielen Sensibilisierung und Erfassung bildet das O
 
 Das Projekt verbindet mehrere Konzepte für Wissensvermittlung und -generierung aus dem didaktischen und dem informationstechnologischen Bereich. „KORplay“ folgt zum einen der Idee des „Digital Game-based Learning“, bei dem Computerspiele als Nebeneffekt Wissen vermitteln und über das Spielen motivieren, länger am Lernprozess teilzunehmen als in klassischen Lernprogrammen. Gleichzeitig stellt es eine Form des „Human-based computation game“ dar, bei dem Menschen innerhalb des Spielprozesses wichtige Aufgaben lösen, die ein Computer nicht leisten kann.
 
-[![KORplay auf einem iPhone im Querformat]({{ site.baseurl }}/wp-content/uploads/2017/05/korplay_iphone_quer_03_500-in-a-row_120525un-300x200.png)]({{ site.baseurl }}/wp-content/uploads/2017/05/korplay_iphone_quer_03_500-in-a-row_120525un.png)
+[![KORplay auf einem iPhone im Querformat]({{ site.baseurl }}/wp-content/uploads/2017/05/korplay_iphone_quer_03_500-in-a-row_120525un-300x200.png){: width="300" height="200"}]({{ site.baseurl }}/wp-content/uploads/2017/05/korplay_iphone_quer_03_500-in-a-row_120525un.png)

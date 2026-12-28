@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Auszeichnung", "CeBIT"]
 permalink: /innovationspreis-it-2012-innovationspreis-it-2013/
-description: "Innovative und interessante Produkte und Dienstleistungen, die sich durch einen besonders hohen Nutzen und eine hohe Funktionalität für mittelständische Unternehmen auszeichnen, …"
+description: "ConedaKOR war 2012 und 2013 beim Innovationspreis-IT der Initiative Mittelstand erfolgreich."
 ---
 
 Innovative und interessante Produkte und Dienstleistungen, die sich durch einen besonders hohen Nutzen und eine hohe Funktionalität für mittelständische Unternehmen auszeichnen, sind Sieger beim Innovationspreis-IT. Die Initiative Mittelstand verleiht ihn seit 2004 jedes Jahr anlässlich der CeBIT.

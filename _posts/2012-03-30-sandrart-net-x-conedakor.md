@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["API", "Backend", "Edition", "Export", "Graph"]
 permalink: /sandrart-net-x-conedakor/
-description: "Sandrart.net ist ein von der Deutschen Forschungsgemeinschaft (DFG) gefördertes Projekt, das am Kunstgeschichtlichen Institut der Goethe-Universität in Frankfurt am Main sowie am …"
+description: "Von 2007 bis 2012 diente ConedaKOR der Online-Edition von Sandrarts „Teutscher Academie“ als Bild-Backend."
 ---
 
 [Sandrart.net](https://web.archive.org/web/20130228170808/http://www.sandrart.net/de/) (Archivversion) ist ein von der Deutschen Forschungsgemeinschaft (DFG) gefördertes Projekt, das am Kunstgeschichtlichen Institut der Goethe-Universität in Frankfurt am Main sowie am Kunsthistorischen Institut in Florenz (Max-Planck-Institut) angesiedelt war. Durchgeführt wurde es in Kooperation mit verschiedenen kunstwissenschaftlichen Institutionen im In- und Ausland. Ziel des Projekts war eine Online-Edition von Joachim von Sandrarts Teutscher Academie der Edlen Bau-, Bild- und Mahlerey-Künste (1675-80), einem der wichtigsten Quellentexte der frühen Neuzeit.  

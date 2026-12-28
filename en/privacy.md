@@ -2,6 +2,7 @@
 layout: page
 lang: en
 title: Privacy policy
+description: "How coneda.net handles personal data: hosting via GitHub Pages, no cookies, no analytics."
 permalink: /en/privacy/
 uebersetzung: /datenschutz/
 ---
@@ -15,7 +16,7 @@ Moritz Schepp and Thorsten Wübbena are responsible for the processing of person
 Postal address:  
 Thorsten Wübbena  
 c/o Leibniz Institute of European History (IEG)  
-Alte Universitätsstrasse 19  
+Alte Universitätsstraße 19  
 55116 Mainz  
 Germany  
 Email: [info@coneda.net](mailto:info@coneda.net)

@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Wikidata"]
 permalink: /wikidata-in-kunsthistorischen-datenbanken/
-description: "Im Rahmen des Workshops „Wikidata in kunsthistorischen Datenbanken“ im Berliner Grimm-Zentrum konnte auch der kommende Wikidata-Lookup-Service in ConedaKOR vorgestellt werden. …"
+description: "Auf einem Workshop im Berliner Grimm-Zentrum haben wir den kommenden Wikidata-Lookup-Service in ConedaKOR vorgestellt."
 ---
 
 Im Rahmen des Workshops „[Wikidata in kunsthistorischen Datenbanken](https://www.kunstgeschichte.hu-berlin.de/veranstaltungen/workshop-wikidata-in-kunsthistorischen-datenbanken/)“ im Berliner Grimm-Zentrum konnte auch der kommende *Wikidata-Lookup-Service* in ConedaKOR vorgestellt werden. Einen Eindruck von der Funktionalität vermittelt dieser kurze [YouTube-Clip](https://youtu.be/4p8tRnih7gg).

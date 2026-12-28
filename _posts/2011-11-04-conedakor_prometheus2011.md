@@ -6,7 +6,7 @@ author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
 tags: ["Ontologie", "prometheus", "Vortrag"]
 permalink: /conedakor_prometheus2011/
-description: "Ein Clip zum Vortrag im Rahmen der prometheus-Tagung 2011: „Die digitale Perspektive – eine schöne Aussicht? Verbinden – verorten – verwandeln – verankern“, 4./5. November 2011 an …"
+description: "Fabian Cremer stellte ConedaKOR auf der prometheus-Tagung 2011 an der Universität zu Köln vor."
 ---
 
 Ein Clip zum Vortrag im Rahmen der prometheus-Tagung 2011: „Die digitale Perspektive – eine schöne Aussicht? Verbinden – verorten – verwandeln – verankern“, 4./5. November 2011 an der Universität zu Köln.

@@ -4,13 +4,16 @@
 <header class="kopf">
   <div class="kopf__innen">
     <a class="marke" href="{{ nav[0].url | relative_url }}">
-      <img src="{{ '/wp-content/uploads/2020/01/conedakor-logo_horizontal_kl.png' | relative_url }}" width="300" height="214" alt="ConedaKOR – zur Startseite">
+      <img src="{{ '/wp-content/uploads/2020/01/conedakor-logo_horizontal_kl.png' | relative_url }}" width="300" height="214" alt="{% if sprache == 'en' %}ConedaKOR – go to homepage{% else %}ConedaKOR – zur Startseite{% endif %}">
     </a>
     <nav class="navigation" aria-label="{% if sprache == 'en' %}Main{% else %}Hauptnavigation{% endif %}">
       <ul>
         {%- for eintrag in nav -%}
           {%- if eintrag.extern -%}
             {%- assign ziel = eintrag.url -%}
+          {%- elsif eintrag.sprache and page.uebersetzung -%}
+            {%- comment -%} Sprachumschalter: zur Übersetzung der aktuellen Seite, sonst zur Startseite {%- endcomment -%}
+            {%- assign ziel = page.uebersetzung | relative_url -%}
           {%- else -%}
             {%- assign ziel = eintrag.url | relative_url -%}
           {%- endif -%}

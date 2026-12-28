@@ -4,12 +4,12 @@ title: "DARIAH-DE Workshop: ConedaKOR. Das graphbasierte Datenbanksystem für Sa
 date: 2020-01-13 17:06:52 +0100
 author: "Thorsten Wübbena"
 categories: ["Aktuelles"]
-tags: ["DARIAH-DE", "Saas", "Workshop"]
+tags: ["DARIAH-DE", "SaaS", "Workshop"]
 permalink: /dariah-de-workshop-conedakor-das-graphbasierte-datenbanksystem-fuer-sammlungen/
-description: "Das Digital Humanities Lab des Leibniz-Institut für Europäische Geschichte (IEG) lädt zu einem ConedaKOR-Workshop nach Mainz ein. Veranstaltungsort: Leibniz-Institut für …"
+description: "Das DH Lab des IEG lädt am 12. Februar 2020 zu einem ConedaKOR-Workshop nach Mainz ein."
 ---
 
-Das Digital Humanities Lab des [Leibniz-Institut für Europäische Geschichte (IEG)](https://www.ieg-mainz.de/) lädt zu einem ConedaKOR-Workshop nach Mainz ein.  
+Das Digital Humanities Lab des [Leibniz-Instituts für Europäische Geschichte (IEG)](https://www.ieg-mainz.de/) lädt zu einem ConedaKOR-Workshop nach Mainz ein.  
   
 **Veranstaltungsort:** Leibniz-Institut für Europäische Geschichte (IEG), Mainz, Alte Universitätsstraße 19, 55116 Mainz, <https://www.ieg-mainz.de/institut/kontakt/>  
 **Veranstalter:** Fabian Cremer und Thorsten Wübbena / [DH Lab](https://www.ieg-mainz.de/institut/dh-lab/), Leibniz-Institut für Europäische Geschichte (IEG)  
