@@ -10,15 +10,19 @@ redirect_from:
 <section class="archiv">
   <h1>Neuigkeiten</h1>
   {%- assign jahre = site.posts | group_by_exp: "beitrag", "beitrag.date | date: '%Y'" -%}
+  {%- comment -%} Anreißer nur für die neuesten Jahrgänge, ältere stehen kompakt mit Titel und Datum {%- endcomment -%}
+  {%- assign mit_anreisser = 5 -%}
   {%- for jahr in jahre %}
-  <div class="archiv__jahr">
+  {%- assign kompakt = false -%}
+  {%- if forloop.index > mit_anreisser -%}{%- assign kompakt = true -%}{%- endif %}
+  <div class="archiv__jahr{% if kompakt %} archiv__jahr--kompakt{% endif %}">
     <h2>{{ jahr.name }}</h2>
     <ul class="archiv__liste">
       {%- for beitrag in jahr.items %}
       <li>
         <a href="{{ beitrag.url | relative_url }}"{% if beitrag.textsprache %} lang="{{ beitrag.textsprache }}"{% endif %}>{{ beitrag.title }}</a>
         <p class="meta">{% include datum.html date=beitrag.date %}{% if beitrag.author and beitrag.author != "" %}, {{ beitrag.author }}{% endif %}</p>
-        {%- if beitrag.description %}
+        {%- if beitrag.description and kompakt == false %}
         <p{% if beitrag.textsprache %} lang="{{ beitrag.textsprache }}"{% endif %}>{{ beitrag.description }}</p>
         {%- endif %}
       </li>

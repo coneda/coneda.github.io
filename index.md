@@ -3,6 +3,11 @@ layout: home
 title: ConedaKOR – Die graphbasierte Datenbank für Sammlungen
 ueberschrift: Die graphbasierte Datenbank für Sammlungen
 lead: ConedaKOR ist ein webbasiertes Datenbanksystem für die Verwaltung und Präsentation von Objektsammlungen in den bildbasierten Kultur- und Geisteswissenschaften. Abbildungen, Videos, PDFs, Personen, Orte und Werke werden als Entitäten in einem Graphen gespeichert und über Beziehungen verknüpft. So lassen sich Zusammenhänge erkunden, statt sie in Listen nachzupflegen.
+aktionen:
+  - text: Mit Docker ausprobieren
+    url: https://github.com/coneda/kor/blob/master/docs/docker.md
+  - text: Beispiel ansehen
+    url: https://classicmayan.kor.de.dariah.eu/
 redirect_from:
   - /conedakor-3/
 uebersetzung: /en/
@@ -25,8 +30,13 @@ uebersetzung: /en/
 ## So sieht ConedaKOR aus
 
 <figure class="bildschirmfoto">
-  <a href="{{ '/assets/img/conedakor-5-1.webp' | relative_url }}"><img src="{{ '/assets/img/conedakor-5-1.webp' | relative_url }}" width="1153" height="1012" loading="lazy" alt="Bildschirmfoto von ConedaKOR 5.1.0: links die Angaben zu einem Maya-Monument, darunter seine Beziehungen zu Ort, Sammlung, Herkunft und Person, rechts drei verknüpfte Fotos."></a>
-  <figcaption>Ein Werk und seine Beziehungen im <a href="https://classicmayan.kor.de.dariah.eu/">Maya Image Archive</a>, das ConedaKOR 5.1.0 einsetzt. Fotos: Karl Herbert Mayer (1978, 1980), <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, veröffentlicht im Maya Image Archive: <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1978_F46_R02_06">KHM_1978_F46_R02_06</a>, <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1980_F70_R01_00">KHM_1980_F70_R01_00</a>, <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1980_F70_R01_01">KHM_1980_F70_R01_01</a></figcaption>
+  <a href="{{ '/assets/img/conedakor-5-1-de.webp' | relative_url }}">
+    <picture>
+      <source media="(max-width: 40rem)" srcset="{{ '/assets/img/conedakor-5-1-de-ausschnitt.webp' | relative_url }}" width="480" height="420">
+      <img src="{{ '/assets/img/conedakor-5-1-de.webp' | relative_url }}" width="1153" height="953" loading="lazy" alt="Bildschirmfoto von ConedaKOR 5.1.0: links die Angaben zu einem Maya-Monument, darunter seine Beziehungen zu Ort, Sammlung, Herkunft und Person, rechts drei verknüpfte Fotos.">
+    </picture>
+  </a>
+  <figcaption>Ein Werk und seine Beziehungen im <a href="https://classicmayan.kor.de.dariah.eu/">Maya Image Archive</a>, das ConedaKOR 5.1.0 einsetzt; hier mit deutscher Oberfläche, die Daten sind auf Englisch erfasst. Fotos: Karl Herbert Mayer (1978, 1980), <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>, veröffentlicht im Maya Image Archive: <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1978_F46_R02_06">KHM_1978_F46_R02_06</a>, <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1980_F70_R01_00">KHM_1980_F70_R01_00</a>, <a href="https://classicmayan.kor.de.dariah.eu/resolve/KHM_1980_F70_R01_01">KHM_1980_F70_R01_01</a></figcaption>
 </figure>
 
 </section>
@@ -61,7 +71,7 @@ Hochschulinstitute, Forschungseinrichtungen und Archive, darunter das Kunstgesch
   - [Felder und Generatoren anlegen](https://www.youtube.com/watch?v=801feeJ3Zuc)
   - [Eine UI-Komponente mit ConedaKOR als Backend schreiben](https://www.youtube.com/watch?v=0dWDk4LCl4I)
 - Fehler melden und Funktionen vorschlagen: [GitHub Issues](https://github.com/coneda/kor/issues)
-- Kommerziellen Support bietet die Wendig OÜ an.
+- Kommerziellen Support bietet die [Wendig OÜ](https://wendig.io) an.
 
 </section>
 

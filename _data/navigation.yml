@@ -1,4 +1,5 @@
-# Hauptnavigation. "extern: true" öffnet den Link in einem neuen Tab und kennzeichnet ihn mit einem Pfeil.
+# Hauptnavigation. "extern: true" kennzeichnet einen Link auf eine andere Website mit einem Pfeil.
+# Der Eintrag mit "sprache" ist der Sprachumschalter; er steht rechts oben, getrennt vom Menü.
 de:
   - titel: Über ConedaKOR
     url: /

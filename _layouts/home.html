@@ -5,6 +5,13 @@ layout: default
   <div class="auftakt__text">
     <h1>{{ page.ueberschrift }}</h1>
     <p class="auftakt__lead">{{ page.lead }}</p>
+    {%- if page.aktionen %}
+    <p class="aktionen">
+      {%- for aktion in page.aktionen %}
+      <a class="knopf{% if forloop.first %} knopf--haupt{% endif %} extern" href="{{ aktion.url }}">{{ aktion.text }}</a>
+      {%- endfor %}
+    </p>
+    {%- endif %}
     {%- assign v = site.data.version -%}
     {%- if page.lang == "en" %}
     <p class="auftakt__version">Current version: <a href="{{ v.release }}">{{ v.nummer }}</a> ({{ v.datum_en }})</p>

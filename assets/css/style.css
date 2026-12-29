@@ -19,6 +19,7 @@
   --serif: "Literata", Georgia, "Times New Roman", serif;
   --sans: "Barlow", "Helvetica Neue", Arial, sans-serif;
   --mass: 40rem;
+  --zeile: 37rem;
   --breit: 72rem;
 }
 
@@ -44,6 +45,8 @@ main:focus { outline: none; }
 
 h1, h2, h3, h4 { font-family: var(--sans); line-height: 1.15; margin: 2.2em 0 0.6em; }
 h1 { font-weight: 300; font-size: clamp(2.2rem, 4.5vw, 3.4rem); letter-spacing: -0.01em; margin-top: 0; }
+/* Sehr lange Wörter in Beitragstiteln trennen, sonst laufen sie auf dem Handy über den Rand */
+.beitrag h1 { overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 18 6 6; }
 h2 { font-weight: 600; font-size: 1.55rem; }
 h3 { font-weight: 600; font-size: 1.25rem; }
 h4 { font-weight: 600; font-size: 1.05rem; }
@@ -63,18 +66,22 @@ hr { border: 0; border-top: 1px solid var(--linie); margin: 2.5rem 0; }
 /* Kopf: das Logo als schwarzer Block, daneben die Navigation */
 .kopf { border-bottom: 1px solid var(--linie); }
 .kopf__innen { max-width: var(--breit); margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: flex-end; gap: 2.5rem; }
-.marke { display: block; flex: none; line-height: 0; }
-.marke img { width: 7.5rem; height: auto; }
+/* Das Logo ist eng beschnitten; der schwarze Rand gibt der Schrift Abstand zur Fensterkante */
+.marke { display: block; flex: none; line-height: 0; background: var(--tinte); padding: 1rem 0.6rem 0.6rem; }
+.marke:focus-visible { outline-offset: -3px; }
+.marke img { width: 7rem; height: auto; }
 .navigation ul { list-style: none; margin: 0; padding: 0 0 0.9rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; }
-.navigation a { font-family: var(--sans); font-weight: 400; font-size: 1.05rem; text-decoration: none; padding: 0.2rem 0; border-bottom: 3px solid transparent; }
-.navigation a:hover { color: var(--tinte); border-bottom-color: var(--linie); }
+.navigation a, .sprachwahl { font-family: var(--sans); font-weight: 400; font-size: 1.05rem; text-decoration: none; padding: 0.2rem 0; border-bottom: 3px solid transparent; }
+.navigation a:hover, .sprachwahl:hover { color: var(--tinte); border-bottom-color: var(--linie); }
 .navigation a[aria-current="page"] { border-bottom-color: var(--kor); }
-.navigation a.extern::after { content: "\2197" / ""; margin-left: 0.2em; font-size: 0.85em; color: var(--grafit); }
+.sprachwahl { flex: none; margin: 0 0 calc(0.9rem - 3px) auto; padding: 0; }
+.extern::after { content: "\2197" / ""; margin-left: 0.2em; font-size: 0.85em; color: var(--grafit); }
 
 main { display: block; }
 
-/* Textspalte für Seiten und Beiträge */
-.spalte { max-width: var(--mass); margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+/* Textspalte für Seiten und Beiträge, an derselben linken Kante wie Logo und Startseite */
+.spalte { max-width: var(--breit); margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.spalte > * { max-width: var(--zeile); }
 .text > :first-child { margin-top: 0; }
 .text img { display: block; margin: 1.6rem 0 0.4rem; }
 .text video { display: block; width: 100%; margin: 1.6rem 0 0.4rem; background: var(--tinte); }
@@ -95,6 +102,12 @@ main { display: block; }
 .auftakt h1 { margin-bottom: 1.2rem; }
 .auftakt__lead { font-size: 1.25rem; line-height: 1.6; max-width: 34rem; }
 .auftakt__version { font-family: var(--sans); color: var(--grafit); }
+.aktionen { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; margin: 1.6rem 0 1.4rem; }
+.knopf { font-family: var(--sans); font-weight: 600; font-size: 1.05rem; line-height: 1.3; text-decoration: none; padding: 0.6rem 1.1rem; border: 2px solid var(--tinte); }
+.knopf::after { color: inherit; }
+.knopf:hover { background: var(--tinte); color: var(--papier); }
+.knopf--haupt { background: var(--tinte); color: var(--papier); }
+.knopf--haupt:hover { background: var(--kor); border-color: var(--kor); }
 .graph { margin: 0; }
 .graph svg { width: 100%; height: auto; display: block; }
 .graph__kanten line { stroke: var(--tinte); stroke-width: 1.5; }
@@ -122,7 +135,8 @@ main { display: block; }
 .veraltet p { margin: 0; }
 
 /* Neuigkeiten: Jahre als Knoten auf einer Linie */
-.archiv { max-width: 56rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.archiv { max-width: var(--breit); margin: 0 auto; padding: 3.5rem 1.5rem 4rem; }
+.archiv > * { max-width: 53rem; }
 .archiv__jahr { display: grid; grid-template-columns: 7rem minmax(0, 1fr); column-gap: 2rem; }
 .archiv__jahr h2 { margin: 0; padding-top: 0.15rem; font-weight: 300; font-size: 1.9rem; position: relative; }
 .archiv__liste { list-style: none; margin: 0; padding: 0 0 2.5rem 2rem; border-left: 1.5px solid var(--tinte); position: relative; }
@@ -133,6 +147,10 @@ main { display: block; }
 .archiv__liste a:hover { text-decoration: underline; text-decoration-color: var(--kor); }
 .archiv__liste .meta { margin: 0.2rem 0 0.3rem; font-size: 0.95rem; }
 .archiv__liste p { margin: 0; font-size: 1rem; }
+.archiv__jahr--kompakt .archiv__liste { padding-bottom: 1.4rem; }
+.archiv__jahr--kompakt .archiv__liste li { margin-bottom: 0.8rem; line-height: 1.35; }
+.archiv__jahr--kompakt .archiv__liste a { font-size: 1.05rem; }
+.archiv__jahr--kompakt .archiv__liste .meta { margin: 0; font-size: 0.9rem; line-height: 1.45; }
 
 /* Fuß */
 .fuss { border-top: 1px solid var(--tinte); font-family: var(--sans); }
@@ -140,10 +158,19 @@ main { display: block; }
 .fuss p { margin: 0 0 0.4rem; }
 .fuss__titel { font-weight: 600; }
 
+/* Kopf in zwei Zeilen: oben Logo und Sprachumschalter, darunter das Menü */
+@media (max-width: 60rem) {
+  .kopf__innen { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 0.6rem 1rem; }
+  .marke { justify-self: start; padding: 0.7rem 0.5rem 0.5rem; }
+  .marke img { width: 5rem; }
+  .sprachwahl { grid-column: 2; grid-row: 1; margin: 0; }
+  .navigation { grid-column: 1 / -1; }
+  .navigation ul { padding-bottom: 0.5rem; gap: 0.2rem 0.9rem; }
+  .navigation a, .sprachwahl { font-size: 1rem; }
+}
+
 /* Schmale Bildschirme */
 @media (max-width: 52rem) {
-  .kopf__innen { flex-direction: column; align-items: flex-start; gap: 1rem; padding-top: 1rem; }
-  .marke img { width: 6rem; }
   .auftakt { grid-template-columns: 1fr; padding-top: 2.5rem; gap: 1.5rem; }
   .auftakt__lead { font-size: 1.125rem; }
   .start section { grid-template-columns: 1fr; }
